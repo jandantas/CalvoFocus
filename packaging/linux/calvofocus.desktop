@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=CalvoFocus
+GenericName=Monitor de Foco nos Estudos
+Comment=Assistente de foco nos estudos com IA local e horas liquidas
+Exec=/usr/local/bin/calvofocus
+Icon=calvofocus
+Terminal=false
+Categories=Education;Utility;
+Keywords=study;focus;pomodoro;webcam;ai;
+StartupWMClass=CalvoFocus
+StartupNotify=true

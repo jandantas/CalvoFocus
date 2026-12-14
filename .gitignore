@@ -1,0 +1,23 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Build & packaging outputs
+build/
+dist/
+*.deb
+*.exe
+*.part
+
+# Local databases & OS artifacts
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+Thumbs.db
